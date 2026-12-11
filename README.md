@@ -38,7 +38,7 @@ Simula una tienda online con productos variados, carrito de compras y proceso de
 
 ## 🔗 Demo
 
-👉 [Ver online en Netlify](https://mitiendaonlinee.netlify.app/)
+👉 [Ver online en GitHub Pages](https://laura-m-stack.github.io/Mi-Tienda-Online/)
 
 ## 📂 Estructura del proyecto
 

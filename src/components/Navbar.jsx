@@ -20,7 +20,7 @@ function Navbar({ carritoCount }) {
           fontWeight: 'bold',
           fontSize: '1.2rem'
                 }}><img
-          src="/logo.svg"
+          src={`${import.meta.env.BASE_URL}logo.svg`}
           alt="Logo"
           style={{ height: '60px' }}
         />
