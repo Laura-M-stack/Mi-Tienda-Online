@@ -19,13 +19,13 @@ function Home() {
         marginBottom: '2rem',
         maxWidth: '800px'
       }}>
-        Bienvenid@ a nuestra tienda de productos variados.
-        ¡Descubrí ofertas únicas en tecnología, hogar, moda y mucho más!
+        Te damos la bienvenida a nuestra tienda de productos variados.
+        ¡Descubre ofertas únicas en tecnología, hogar, moda y mucho más!
       </p>
 
       <Link to="/productos">
         <button>
-          Ver Productos
+          Ver productos
         </button>
       </Link>
     </div>
