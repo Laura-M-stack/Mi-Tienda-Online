@@ -23,13 +23,13 @@ function Footer() {
         <h2 style={{ color: '#4b007d', marginBottom: '1rem' }}>Información</h2>
         <ul style={{ listStyle: 'none', padding: 0 }}>
           <li style={{ marginBottom: '0.5rem' }}>
-            <a href="#" style={{ color: '#6e6e6e', textDecoration: 'none' }}>Política de Privacidad</a>
+            <a href="#" style={{ color: '#6e6e6e', textDecoration: 'none' }}>Política de privacidad</a>
           </li>
           <li style={{ marginBottom: '0.5rem' }}>
-            <a href="#" style={{ color: '#6e6e6e', textDecoration: 'none' }}>Términos y Condiciones</a>
+            <a href="#" style={{ color: '#6e6e6e', textDecoration: 'none' }}>Términos y condiciones</a>
           </li>
           <li style={{ marginBottom: '0.5rem' }}>
-            <a href="#" style={{ color: '#6e6e6e', textDecoration: 'none' }}>Envíos y Devoluciones</a>
+            <a href="#" style={{ color: '#6e6e6e', textDecoration: 'none' }}>Envíos y devoluciones</a>
           </li>
         </ul>
       </div>

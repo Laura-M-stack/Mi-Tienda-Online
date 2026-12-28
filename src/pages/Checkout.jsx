@@ -10,7 +10,7 @@ function Checkout({ carrito, vaciarCarrito }) {
       Swal.fire({
         icon: 'warning',
         title: 'No hay productos en el pedido',
-        text: 'Por favor, agregá productos al carrito antes de pagar.',
+        text: 'Agrega productos al carrito antes de pagar.',
         confirmButtonColor: '#a46fff'
       })
     } else {
